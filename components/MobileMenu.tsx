@@ -40,7 +40,7 @@ const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose, company, cartC
 				<Link to="/" onClick={onClose} className="px-4 py-3 border-b border-slate-700 text-gray-300 hover:bg-slate-700/50 transition-colors">Главная</Link>
 				<Link to="/categories" onClick={onClose} className="px-4 py-3 border-b border-slate-700 text-gray-300 hover:bg-slate-700/50 transition-colors">Промышленное оборудование</Link>
 				<Link to="/about" onClick={onClose} className="px-4 py-3 border-b border-slate-700 text-gray-300 hover:bg-slate-700/50 transition-colors">О компании</Link>
-				<Link to="/household-categories" onClick={onClose} className="px-4 py-3 border-b border-slate-700 text-gray-300 hover:bg-slate-700/50 transition-colors">Бытовое оборудование</Link>
+				<Link to="/automation" onClick={onClose} className="px-4 py-3 border-b border-slate-700 text-gray-300 hover:bg-slate-700/50 transition-colors">Автоматизация бизнеса</Link>
 				<Link to="/news" onClick={onClose} className="px-4 py-3 border-b border-slate-700 text-gray-300 hover:bg-slate-700/50 transition-colors">Новости</Link>
 				<Link to="/design" onClick={onClose} className="px-4 py-3 border-b border-slate-700 text-gray-300 hover:bg-slate-700/50 transition-colors">Проектирование</Link>
 				<Link to="/contacts" onClick={onClose} className="px-4 py-3 border-b border-slate-700 text-gray-300 hover:bg-slate-700/50 transition-colors">Контакты</Link>

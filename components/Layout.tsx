@@ -199,7 +199,7 @@ const HeaderContent: React.FC<{ company: CompanyDto | null; isMenuOpen: boolean;
 								<Link to="/" className="text-gray-300 hover:text-emerald-400 transition-colors text-sm font-medium">Главная</Link>
 								<Link to="/categories" className="text-gray-300 hover:text-emerald-400 transition-colors text-sm font-medium">Промышленное оборудование</Link>
 								<Link to="/about" className="text-gray-300 hover:text-emerald-400 transition-colors text-sm font-medium">О компании</Link>
-								<Link to="/household-categories" className="text-gray-300 hover:text-emerald-400 transition-colors text-sm font-medium">Бытовое оборудование</Link>
+								<Link to="/automation" className="text-gray-300 hover:text-emerald-400 transition-colors text-sm font-medium">Автоматизация бизнеса</Link>
 								<Link to="/news" className="text-gray-300 hover:text-emerald-400 transition-colors text-sm font-medium">Новости</Link>
 								<Link to="/design" className="text-gray-300 hover:text-emerald-400 transition-colors text-sm font-medium">Проектирование</Link>
 								<Link to="/contacts" className="text-gray-300 hover:text-emerald-400 transition-colors text-sm font-medium">Контакты</Link>
@@ -248,7 +248,7 @@ const LayoutContent: React.FC<{ company: CompanyDto | null }> = ({ company }) =>
 			<HeaderContent company={company} isMenuOpen={isMenuOpen} setIsMenuOpen={setIsMenuOpen} hideOnMobile={hideHeaderMobile} />
 			<MobileMenu isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} company={company} cartCount={cartCount} />
 			<main className="flex-grow relative z-30">
-				<Outlet />
+				<Outlet context={{ company }} />
 			</main>
 
 			<Footer company={company} getImageUrl={getImageUrl} />

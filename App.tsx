@@ -11,6 +11,7 @@ import { CartPage } from './pages/CartPage';
 import NewsPage from './pages/NewsPage';
 import NewsDetailPage from './pages/NewsDetailPage';
 import DesignPage from './pages/DesignPage';
+import AutomationPage from './pages/AutomationPage';
 import ContactsPage from './pages/ContactsPage';
 import OrdersPage from './pages/OrdersPage';
 import { OrderDetailPage } from './pages/OrderDetailPage';
@@ -50,6 +51,7 @@ function App() {
 							<Route path="news" element={<NewsPage />} />
 							<Route path="news/:id" element={<NewsDetailPage />} />
 							<Route path="about" element={<AboutPage />} />
+							<Route path="automation" element={<AutomationPage />} />
 							<Route path="design" element={<DesignPage />} />
 							<Route path="contacts" element={<ContactsPage />} />
 							<Route path="orders" element={<OrdersPage />} />
